@@ -1,0 +1,10 @@
+15:06:12 **** Incremental Build of configuration Debug for project soe-tp0_02-semihosting ****
+make -j4 all 
+arm-none-eabi-size  soe-tp0_02-semihosting.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17188	     16	   5736	  22940	   599c	soe-tp0_02-semihosting.elf
+Finished building: default.size.stdout
+ 
+
+15:06:13 Build Finished. 0 errors, 0 warnings. (took 811ms)
+
